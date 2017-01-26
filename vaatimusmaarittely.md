@@ -94,6 +94,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ## Asiakaspolku (Customer Journey)
 
 ### Blaa Blaa Asiakaspolku 
+![](https://i.imgur.com/bpNFrsT.png)
 
 ### Kokohoito
 
