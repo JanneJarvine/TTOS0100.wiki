@@ -2,5 +2,5 @@
 
 Blaa Blaa
 
-![](https://imgur.com/sxgcvId)  
+![](https://i.imgur.com/sxgcvId.png)  
 
