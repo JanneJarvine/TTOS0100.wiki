@@ -48,6 +48,15 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
+### Asiakasprofiili:
+
+![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)
+[Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
+
+
+
+![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
 dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
@@ -84,14 +93,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakaspolku (Customer Journey)
 
-### Asiakasprofiili:
+### Blaa Blaa Asiakaspolku 
 
-![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)
-[Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
+### Kokohoito
 
+![](https://i.imgur.com/ZsIHLV5.png)
 
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
