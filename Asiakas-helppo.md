@@ -1,7 +1,7 @@
 # Pertti P Pelikaani
 
 
-<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="480px" />
+<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="200px" />
 
   * Pertti P Pelikaani
   * pertti on 32 vuotias ICT-opiskelija. 
