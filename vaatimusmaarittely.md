@@ -43,7 +43,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Asiakasprofiili:
 
-![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)
+![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)  
 [Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
 
 
