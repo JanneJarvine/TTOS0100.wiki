@@ -1,10 +1,10 @@
 # Pertti P Pelikaani
 
 
-![](https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg)
+<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="480px" />
 
   * Pertti P Pelikaani
-  * pertti on 32 vuotias tradenomi. 
+  * pertti on 32 vuotias ICT-opiskelija. 
   * Hän on kolmannen vuoden opiskelija vuoden opiskelija, joka on suorittanut lähes kaikki vaadittavat kurssit ja suunnittelee opinnäytetyön aloittamista.
 
   * Arvo: Mahtiankat, kulmakarvat
