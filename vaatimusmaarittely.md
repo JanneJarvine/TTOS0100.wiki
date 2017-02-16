@@ -49,6 +49,15 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 <img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" />  
 [Helppo asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
 
+<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" />  
+[Keepo](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
+<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" />  
+[Ankeuttaja](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
+
+
+
 
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
