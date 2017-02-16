@@ -19,9 +19,8 @@
 
 ## Johdatus
 
-Mikä on tämän vaatimusmäärittelydokumentin tehtävä?
-
-* Mihin se liittyy ?
+Vaatimusmäärittelydokumentin tarkoitus on kuvata ohjelmistoprojektin tavoitteita ja vaatimuksia.
+Tässä dokumentissa määritellään miten lopullisen ohjelmiston tulisi toimia ja millä keinoilla nämä toiminnallisuudet saavutetaan.
 * Tärkeätä tietää/oleellista lukijalle ?
 
 ### Palvelukuvaus
