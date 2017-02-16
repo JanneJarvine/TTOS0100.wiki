@@ -46,6 +46,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)  
 [Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
 
+<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" />  
+[Helppo asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
 
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
