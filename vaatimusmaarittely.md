@@ -21,15 +21,14 @@
 
 Vaatimusmäärittelydokumentin tarkoitus on kuvata ohjelmistoprojektin tavoitteita ja vaatimuksia.
 Tässä dokumentissa määritellään miten lopullisen ohjelmiston tulisi toimia ja millä keinoilla nämä toiminnallisuudet saavutetaan.
-* Tärkeätä tietää/oleellista lukijalle ?
 
 ### Palvelukuvaus
 
-Pyri vastaamaan seuraaviin kysymyksiin!
+Palvelun tarkoitus on helpottaa opinnäytetyön arviointiprosessia. 
+Vanha arviointiprosessi on ollut erittäin työläs sekä opiskelijalle, että ohjaajille ja siksi tarkoituksena on sulauttaa nämä toiminnot helppokäyttöiseen palveluun.
 
-* Mitä määritetyltä palvelulta odotetaan?
-* Miten käytön oletetaan tapahtuvan
-* Mitä saadaan hyötyä
+Palvelun oletetaan olevan käytettävissä esim. verkkopalvelulla. Tämä helpottaa kaikkien osapuolien työtä, kun arviointia ja ohjausta voidaan toteuttaa palvelun kautta.
+
 ### Vaatimusmäärittelytyön tilaaja
 
 Vastaa seuraaviin kysymyksiin!
