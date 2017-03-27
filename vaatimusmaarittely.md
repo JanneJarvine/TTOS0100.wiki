@@ -37,59 +37,39 @@ Karo Saharinen
 
 JAMK:n Ohjelmistosuunnittelu ja -testauskurssin opiskelijat.
 
-## Asiakastarina
+## Opiskelijan asiakastarina
 
-
-
-
-
-
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija sopii yrityksen edustajan kanssa mahdollisen opinnäytetyön aiheen. Opiskelija toimittaa aiheen koulutusvastaavalle hyväksyttäväksi. Koulutusvastaava hyväksyy aiheen ja opiskelijan työlle valitaan kaksi ohjaajaa. Opiskelija toimittaa opinnäytetyön raportista versioita ohjaajille, kunnes nämä arvioivat työn olevan valmis.
+Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toimittaa myös työstään itsearvion. Tämän jälkeen opiskelija jää odottamaan arvostelun tuloksia. 
+ 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-### Asiakasprofiili:
-
-![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)  
-[Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
-
-<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" />  
-[Helppo asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
-
-<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" />  
-[Keepo](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
-
-<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" />  [Ankeuttaja](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
-
-
-## Sidosryhmäkuva (Stakeholder map)
+### Sidosryhmäkuva (Stakeholder map)
 
 Blaa BLaa  
 ![](https://i.imgur.com/sxgcvId.png)  
 [Linkki Stakeholder Map-sivulle koska...](https://github.com/JanneJarvine/TTOS0100/wiki/Stakeholder-Map)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+### Asiakasprofiilit:
+
+![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)<br />
+[Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
+
+<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" /><br />
+[Helppo asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
+<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
+[Keepo](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
+<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Ankeuttaja](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 ## Asiakaspolku (Customer Journey)
 
-### Blaa Blaa Asiakaspolku 
+### Opiskelijan asiakaspolku 
 ![](https://i.imgur.com/bpNFrsT.png)
 
 ### Kokohoito
