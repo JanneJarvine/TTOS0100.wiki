@@ -13,9 +13,9 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Nimimerkki
-* Versionumero 0.0.1
+* Versionumero 0.3.3
 * [Linkki vaatimusmäärittelyyn](https://github.com/JanneJarvine/TTOS0100/wiki/vaatimusmaarittely)
-* [kalasivu](kala-info) 
+<!-- [kalasivu](kala-info)  -->
 
 
 
