@@ -65,8 +65,6 @@ Blaa BLaa
 <img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Ankeuttaja](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 ## Asiakaspolku (Customer Journey)
 
 ### Opiskelijan asiakaspolku 
