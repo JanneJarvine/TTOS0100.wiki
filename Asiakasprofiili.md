@@ -12,6 +12,7 @@
 Todennäköinen tuleva opinnäytetyön suorittaja
 
 ###Hermanni Hiiri
+[AP2](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Hermanni-Hiiri)
 
 <img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" />
 
