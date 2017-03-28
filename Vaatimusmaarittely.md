@@ -77,6 +77,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![](http://i.imgur.com/KYPq9vr.png)
 [Käyttötapaus 1: Palveluun kirjatuminen](https://github.com/JanneJarvine/TTOS0100/wiki/KT1-kirjautuminen) <br />
 [Käyttötapaus 2: Opinnäytetyön ohjaus](https://github.com/JanneJarvine/TTOS0100/wiki/KT2-ohjaus) <br />
 [Käyttötapaus 3: Opinnäytetyön arviointi](https://github.com/JanneJarvine/TTOS0100/wiki/KT3-arviointi) <br />
