@@ -64,7 +64,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 ### Opiskelijan asiakaspolku 
 ![](http://i.imgur.com/VmriYtl.png)
-[Asiakaspolku](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakaspolku)
+[Muut asiakaspolut](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakaspolku)
 
 <!-- ### Työn tilaajan asiakaspolku
 ![](http://i.imgur.com/iyNFBFq.png)
