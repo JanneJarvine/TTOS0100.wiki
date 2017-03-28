@@ -53,15 +53,18 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ### Asiakasprofiilit:
 
 ![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)<br />
-[Vaikea asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-vaikea)
+[Martti Marsu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Martti-Mursu)
 
 <img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" /><br />
-[Helppo asiakas](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+[Hermanni Hiiri](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Hermanni-Hiiri)
 
 <img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
-[Keepo](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+[Karoliina Karhu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Karoliina-Karhu)
 
-<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Ankeuttaja](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakas-helppo)
+<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
+[Tellervo Turska](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Tellervo-Turska)
+
+<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Rita Repulsa](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Rita-Repulsa)
 
 
 ## Asiakaspolku (Customer Journey)
