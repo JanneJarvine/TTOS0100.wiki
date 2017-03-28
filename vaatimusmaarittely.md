@@ -48,8 +48,8 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ### Sidosryhmäkuva (Stakeholder map)
 
 Blaa BLaa  
-![](https://i.imgur.com/sxgcvId.png)  
-[Linkki Stakeholder Map-sivulle koska...](https://github.com/JanneJarvine/TTOS0100/wiki/Stakeholder-Map)
+![](http://i.imgur.com/oSFwGDR.png)  
+[Linkki Stakeholder Map-sivulle](https://github.com/JanneJarvine/TTOS0100/wiki/Stakeholder-Map)
 
 ### Asiakasprofiilit:
 
