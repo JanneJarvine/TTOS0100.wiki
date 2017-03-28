@@ -52,8 +52,6 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 ### Asiakasprofiilit:
 
-[Asiakasprofiilit](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili)
-
 [Martti Marsu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Martti-Mursu) <br />  
 [Hermanni Hiiri](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#hermanni-hiiri) <br />  
 [Karoliina Karhu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#karoliina-karhu) <br />  
