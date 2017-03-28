@@ -67,7 +67,20 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ## Asiakaspolku (Customer Journey)
 
 ### Opiskelijan asiakaspolku 
-![](https://i.imgur.com/bpNFrsT.png)
+![](http://i.imgur.com/q6M1nMS.png)
+
+### Työn tilaajan asiakaspolku
+![](http://i.imgur.com/iyNFBFq.png)
+
+### Koulutusvastaavan asiakaspolku
+![](http://i.imgur.com/DepIWfg.png)
+
+### Ohjaajien 1 ja 2 asiakaspolku
+![](http://i.imgur.com/lHXyW59.png)
+
+### Vertaisopiskelijan asiakaspolku
+![](http://i.imgur.com/CKs2XUX.png)
+
 
 ### Kokohoito
 
