@@ -85,11 +85,24 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ## Touchpoint-kuvaaja
 ![](http://i.imgur.com/fSoUi5U.png)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements) (10kpl...)
+## Palvelun yleiset toiminnalliset vaatimukset
 
+| Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| VA001 | Palveluun pystyy kirjautumaan JAMK:n tunnuksilla | Toiminnallisuus |
+| VA002 | Käyttäjät näkevät vain heille tarkoitettua sisältöä | Tiedonhallinta |
+| VA003 | Opiskelija voi seurata arviointeja | Toiminnallisuus |
+| VA004 | Ohjaaja voi seurata työn edistymistä | Toiminnallisuus|
+| VA005 | Palvelu lähettää kutsun työn arviointiin | Ilmoitukset |
+| VA006 | Arviointiin osallistuvien tietoja täytyy pystyä muokkaamaan | Tiedonhallinta |
+| VA007 | Palvelussa täytyy olla käyttöohjeet | Toiminnallisuus |
+| VA008 | Oppilas antaa työntilaajan sekä vertaisopiskelijan tiedot | Tiedonhallinta |
+| VA009 | Dokumentit täytyy olla luettavissa palvelussa | Toiminnallisuus |
+| VA010 | Opinnäytetyö täytyy pystyä poistamaan | Toiminnallisuus |
 
+## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus-ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
