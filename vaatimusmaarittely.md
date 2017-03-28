@@ -53,22 +53,13 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ### Asiakasprofiilit:
 
 [Asiakasprofiilit](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili)
-![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)<br />
-[Martti Marsu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Martti-Mursu)
 
-<img src="https://funnyypicks.files.wordpress.com/2013/09/funny-people-face2.jpg" width="280px" /><br />
-[Hermanni Hiiri](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#hermanni-hiiri)
-
-<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
-[Karoliina Karhu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#karoliina-karhu)
-
-<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
-[Tellervo Turska](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#tellervo-turska)
-
-<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
-[Juhani Jullikka](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#juhani-jullikka)
-
-<img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Rita Repulsa](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#rita-repulsa)
+[Martti Marsu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Martti-Mursu) <br />  
+[Hermanni Hiiri](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#hermanni-hiiri) <br />  
+[Karoliina Karhu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#karoliina-karhu) <br />  
+[Tellervo Turska](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#tellervo-turska) <br />  
+[Juhani Jullikka](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#juhani-jullikka) <br />  
+[Rita Repulsa](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#rita-repulsa)
 
 
 ## Asiakaspolku (Customer Journey)
