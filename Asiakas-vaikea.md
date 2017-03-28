@@ -1,23 +1,15 @@
 # Martti Marsu
 
-Keksi näitä lisää!
 
 ![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)
 
   * Martti Marsu
-  * Martti on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Martti on 23 vuotias opiskelija. 
+  * Hän on kolmannen vuoden opiskelija ja laiskanpullea polle, jolla on tapana jättää hommat viime tippaan ja asennoitua      oikein opintoihin.
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Todennäköinen tuleva opinnäytetyön suorittaja
 
-### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
