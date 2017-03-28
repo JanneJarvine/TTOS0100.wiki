@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Opinnäytetyösovelluksen vaatimusmäärittely
 
 
 ![](https://s-media-cache-ak0.pinimg.com/736x/5c/df/fa/5cdffade9fccb40f05fc83b54548832c.jpg)
