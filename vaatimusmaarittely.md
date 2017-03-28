@@ -52,6 +52,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 ### Asiakasprofiilit:
 
+[Asiakasprofiilit](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili)
 ![](http://files.gamebanana.com/img/ico/sprays/phoenixspray.png)<br />
 [Martti Marsu](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Martti-Mursu)
 
