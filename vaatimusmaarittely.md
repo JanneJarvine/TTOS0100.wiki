@@ -64,6 +64,9 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 <img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
 [Tellervo Turska](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Tellervo-Turska)
 
+<img src="http://www.funpedia.net/imgs/oct10/funny-caricatures-of-famous-people-01.jpg" width="280px" /><br />
+[Juhani Jullikka](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Tellervo-Turska)
+
 <img src="https://s-media-cache-ak0.pinimg.com/originals/d9/25/d7/d925d7d17c09e32e493dcf54cf1823d2.jpg" width="280px" /><br />  [Rita Repulsa](https://github.com/JanneJarvine/TTOS0100/wiki/Asiakasprofiili#Rita-Repulsa)
 
 
