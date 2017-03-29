@@ -85,7 +85,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 ## Touchpoint-kuvaaja
 ![](http://i.imgur.com/fSoUi5U.png)
 
-## Palvelun yleiset toiminnalliset vaatimukset
+## Palvelun yleiset toiminnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
@@ -111,7 +111,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 | EI005 | Palvelun täytyy pystyä käyttämään JAMK:n tietokantaa | Ei-toiminnallinen |
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
@@ -119,7 +119,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 | SU002 | Sivun latauksen vasteaika tarpeeksi nopea | Suorituskyky | 
 | SU003 | Vaatimus? | Suorituskyky | 
 
-### Tietoturva
+### Tietoturva (Security)
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
