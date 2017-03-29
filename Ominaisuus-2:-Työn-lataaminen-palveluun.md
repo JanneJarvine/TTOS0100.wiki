@@ -20,14 +20,14 @@ Ominaisuuteen liittyvät vaatimukset
 | Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
 | VA001 | Palveluun pystyy kirjautumaan JAMK:n tunnuksilla | Toiminnallisuus |
+| VA009 | Dokumentit täytyy olla luettavissa palvelussa | Toiminnallisuus |
+| VA010 | Opinnäytetyö täytyy pystyä poistamaan | Toiminnallisuus |
 
 | Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| EI001 | Palvelun käyttö tulee olla helppoa | Ei-toiminnallinen |
-| EI002 | Palvelun täytyy toimia suosituimmilla selaimilla | Ei-toiminnallinen |
-| EI005 | Palvelun täytyy pystyä käyttämään JAMK:n tietokantaa | Ei-toiminnallinen |
+| EI004 | Dokumentoinnissa täytyy käyttää JAMK:n raportointipohjaa | Ei-toiminnallinen 
 
- Id | Vaatimuksen kuvaus | kategoria |
+|Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
 | TI002 | Tunnistautuminen JAMK:n tunnuksilla | Tietoturva | 
 
