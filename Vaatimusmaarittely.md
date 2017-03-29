@@ -2,17 +2,17 @@
 
 
 ## Sisällysluettelo
-*[Johdatus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#johdatus)
-*[Palvelukuvaus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelukuvaus)
-*[Johdatus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittelyty%C3%B6n-tilaaja)
-*[Asiakastarina](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#opiskelijan-asiakastarina)
-*[Sidosryhmät](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-*[Asiakasprofiilit](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#asiakasprofiilit)
-*[Käyttötapaukset](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
-*[Touchpoint](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#touchpoint-kuvaaja)
-*[Vaatimukset](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelun-yleiset-toiminnalliset-vaatimukset-functional-requirements)
-*[Ominaisuudet](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-*[Mock Up-Prototyyppi](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi)
+*[Johdatus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#johdatus) <br />
+*[Palvelukuvaus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelukuvaus) <br />
+*[Johdatus](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#vaatimusm%C3%A4%C3%A4rittelyty%C3%B6n-tilaaja) <br />
+*[Asiakastarina](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#opiskelijan-asiakastarina) <br />
+*[Sidosryhmät](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions) <br />
+*[Asiakasprofiilit](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#asiakasprofiilit) <br />
+*[Käyttötapaukset](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases) <br />
+*[Touchpoint](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#touchpoint-kuvaaja) <br />
+*[Vaatimukset](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelun-yleiset-toiminnalliset-vaatimukset-functional-requirements) <br />
+*[Ominaisuudet](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features) <br />
+*[Mock Up-Prototyyppi](https://github.com/JanneJarvine/TTOS0100/wiki/Vaatimusmaarittely#palvelu-mockup-prototyyppi) <br />
 
 
 ## Johdatus
