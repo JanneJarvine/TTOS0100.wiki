@@ -114,7 +114,6 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 |:-:|:-:|:-:|
 | SU001 | Täytyy kestää useita samanaikaisia yhteyksiä | Suorituskyky |  
 | SU002 | Sivun latauksen vasteaika tarpeeksi nopea | Suorituskyky | 
-| SU003 | Vaatimus? | Suorituskyky | 
 
 ### Tietoturva (Security)
 
