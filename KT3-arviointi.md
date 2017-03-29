@@ -1,4 +1,5 @@
 ### Opinnäytetyön arviointi
+![](http://i.imgur.com/ZiW0as4.png)
 
 Kun työ on todettu valmiiksi arviointiin, lähtee palvelusta ilmoitus tiedossa oleville arviointiraadin jäsenille.
 Nämä kirjautuvat sisään palveluun, lukevat työn ja antavat sille arvosanan
