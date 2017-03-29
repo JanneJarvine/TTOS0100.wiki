@@ -1,1 +1,36 @@
-## Sisäänkirjautuminen
+## Kuvaus:
+
+Käyttäjä voi kirjautua sisään palveluun JAMK-tunnuksilla.
+
+## Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+
+[Sisään kirjautuminen palveluun](https://github.com/JanneJarvine/TTOS0100/wiki/KT1-kirjautuminen)
+
+## Mahdolliset käyttäjätarinat (User Storys)
+
+Käyttäjä kirjautuu henkilökohtaisilla tai väliaikaisilla tunnuksillaan sisään palveluun.
+
+[Tästä linkistä Mock Up-prototyyppiä](https://github.com/JanneJarvine/TTOS0100/wiki/Mock-up)
+
+Ominaisuuteen liittyvät vaatimukset
+
+| Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| VA001 | Palveluun pystyy kirjautumaan JAMK:n tunnuksilla | Toiminnallisuus |
+
+| Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| EI001 | Palvelun käyttö tulee olla helppoa | Ei-toiminnallinen |
+| EI002 | Palvelun täytyy toimia suosituimmilla selaimilla | Ei-toiminnallinen |
+| EI005 | Palvelun täytyy pystyä käyttämään JAMK:n tietokantaa | Ei-toiminnallinen |
+
+ Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TI002 | Tunnistautuminen JAMK:n tunnuksilla | Tietoturva | 
+
+| Testi  | Testin lähde  | Kuka vastaa  |
+|:-: | :-:|:-:|
+| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+
