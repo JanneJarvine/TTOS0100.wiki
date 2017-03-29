@@ -133,7 +133,7 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 
 ## Palvelu MockUp-prototyyppi
-[Mock up -prototyyppi ]()
+[Mock up -prototyyppi ](https://github.com/JanneJarvine/TTOS0100/wiki/Mock-up)
 
 
 ## Testaus
