@@ -1,5 +1,7 @@
 ## Kirjautuminen sisään palveluun
 
+![](http://i.imgur.com/0vc8CHv.png)
+
 Palvelun käyttäjä kirjautuu JAMK:n tunnuksilla
 
 Laatija: Janne Järvinen. <br />
