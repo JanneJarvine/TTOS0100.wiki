@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* JanneJarvine
+* Janne Järvinen, K1742, TTV15s6 | JanneJarvine Slakissa
 * Versionumero 0.8.3
 * [Linkki vaatimusmäärittelyyn](https://github.com/JanneJarvine/TTOS0100/wiki/vaatimusmaarittely)
 <!-- [kalasivu](kala-info)  -->
