@@ -6,6 +6,7 @@ Linkki työn lataamisen sivulle löytyy Linkkilistasta sivun vasemmassa laidassa
 ## Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
 [Sisään kirjautuminen palveluun](https://github.com/JanneJarvine/TTOS0100/wiki/KT1-kirjautuminen)
+[Opinnäytetyön ohjaus](https://github.com/JanneJarvine/TTOS0100/wiki/KT2-ohjaus)
 
 ## Mahdolliset käyttäjätarinat (User Storys)
 
