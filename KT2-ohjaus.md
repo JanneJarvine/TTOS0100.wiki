@@ -1,5 +1,5 @@
 ### Opinnäytetyön ohjaus
-
+![](http://i.imgur.com/KYPq9vr.png)
 Opiskelija lataa uusimman version työstään tai lukee ohjaajan arvostelun.
 
 Laatija: Janne Järvinen. <br />
