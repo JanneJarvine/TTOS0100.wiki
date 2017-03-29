@@ -100,84 +100,43 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 | VA009 | Dokumentit täytyy olla luettavissa palvelussa | Toiminnallisuus |
 | VA010 | Opinnäytetyö täytyy pystyä poistamaan | Toiminnallisuus |
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-| Vaatimus-ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Vaatimus-ID | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| EI001 | Palvelun käyttö tulee olla helppoa | Ei-toiminnallinen |
+| EI002 | Palvelun täytyy toimia suosituimmilla selaimilla | Ei-toiminnallinen |
+| EI003 | Palvelun pitää olla käytettävissä myös englanniksi | Ei-toiminnallinen |
+| EI004 | Dokumentoinnissa täytyy käyttää JAMK:n raportointipohjaa | Ei-toiminnallinen |
+| EI005 | Palvelun täytyy pystyä käyttämään JAMK:n tietokantaa | Ei-toiminnallinen |
 
 
 ### Suorituskyky? (Performance)
 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| SU001 | Täytyy kestää useita samanaikaisia yhteyksiä | Suorituskyky |  
+| SU002 | Sivun latauksen vasteaika tarpeeksi nopea | Suorituskyky | 
+| SU003 | Vaatimus? | Suorituskyky | 
 
+### Tietoturva
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TI001 | Yhteyden täytyy olla suojattu | Tietoturva |
+| TI002 | Tunnistautuminen JAMK:n tunnuksilla | Tietoturva | 
 
-### Luotettavuus?
+## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| Ominaisuus | Prioriteetti | Kategoria | 
+|:-:|:-:|:-:|
+| Työn lataaminen palveluun | Korkea | Toiminnallisuus |
+| Työn arviointi | Korkea | Toiminnallisuus |
+| Sisäänkirjautuminen | Korkea | Tietoturva |
 
 
 ## Palvelu MockUp-prototyyppi
 [Mock up -prototyyppi ]()
-
-## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-
-
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 ## Testaus
