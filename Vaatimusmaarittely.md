@@ -126,9 +126,9 @@ Tämän jälkeen työ menee arviointiryhmälle arvosteluun, mihin opiskelija toi
 
 | Ominaisuus | Prioriteetti | Kategoria | 
 |:-:|:-:|:-:|
-| [Sisäänkirjautuminen](https://github.com/JanneJarvine/TTOS0100/wiki/Ominaisuus1) | Korkea | Toiminnallisuus |
+| [Sisäänkirjautuminen](https://github.com/JanneJarvine/TTOS0100/wiki/Ominaisuus-1:-Sis%C3%A4%C3%A4nkirjautuminen) | Korkea | Toiminnallisuus |
 | [Työn lataaminen palveluun](https://github.com/JanneJarvine/TTOS0100/wiki/Ominaisuus-2:-Ty%C3%B6n-lataaminen-palveluun) | Korkea | Toiminnallisuus |
-| [Työn arviointi](https://github.com/JanneJarvine/TTOS0100/wiki/Ominaisuus3) | Korkea | Tietoturva |
+| [Työn arviointi](https://github.com/JanneJarvine/TTOS0100/wiki/Ominaisuus-3:-Ty%C3%B6n-arviointi) | Korkea | Tietoturva |
 
 
 ## Palvelu MockUp-prototyyppi
