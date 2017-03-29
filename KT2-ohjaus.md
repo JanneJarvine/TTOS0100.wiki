@@ -2,16 +2,16 @@ Opinnäytetyön ohjaus
 
 Opiskelija lataa uusimman version työstään tai lukee ohjaajan arvostelun.
 
-Laatija: Janne Järvinen.
-Päiväys: 29.03.2017.
-Prosessi: Opinnäytetyön ohjaus
+Laatija: Janne Järvinen. <br />
+Päiväys: 29.03.2017. <br />
+Prosessi: Opinnäytetyön ohjaus <br />
 Versio: 0.99
 
 Käyttäjäroolit
 
-Opiskelija:	Työn lataus palveluun ja arvostelun lukeminen.
-Ohjaaja 1:	Työn lukeminen ja arvostelun antaminen.
-Ohjaaja 2:	Työn lukeminen ja arvostelun antaminen.
+Opiskelija:	Työn lataus palveluun ja arvostelun lukeminen. <br />
+Ohjaaja 1:	Työn lukeminen ja arvostelun antaminen. <br />
+Ohjaaja 2:	Työn lukeminen ja arvostelun antaminen. <br />
 
 Esitiedot/ehdot
 
